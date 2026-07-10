@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> About Me </title>
+        <style>
+            body {
+                background-color: pink;
+                font-family: Arial, Helvetica, sans-serif;
+                margin: 0;
+                padding: 20px;
+            }
+            h1 {
+                color: yellow;
+                text-align: center; 
+            }
+            p {
+                font-size: 18px;
+                line-height: 1.6;
+            }
+            ul {
+                background-color: white;
+                padding: 20px;
+                border-radius: 10px;
+                width: 300px;
+            }
+            .header{
+                background-color: grey;
+                color: white;
+                padding: 20px;
+                border-radius: 7px;
+                text-align: center;
+            }
+            .content{
+                background-color: white;
+                padding: 20px;
+                margin-top: 20px;
+                border-radius: 10px;
+            }
+            .links{
+                margin-top: 20px;
+                padding: 20px;
+            }
+            a{
+                color: blue;
+                text-decoration: none;
+                font-weight: bold;
+            }
+            a:hover{
+                color: bisque;
+                background-color: grey;
+                padding: 5px 10px;
+                border-radius: 5px;
+            }
+            ul li{
+                padding: 5px;
+                cursor: pointer;
+            }
+            ul li:hover{
+                background-color: pink;
+                border-radius: 5px;
+            }
+            button{
+                background-color: grey;
+                color: white;
+                padding: 10px 20px;
+                border: none;
+                border-radius: 8px;
+                font-size: 16px;
+                cursor: pointer;
+            }
+            button:hover{
+                background-color: pink;
+                color: grey;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="header">
+         <h1> Welcome to my autobiography. </h1>
+        </div>
+        <div class="content">
+         <p>
+            i'm a guy who dreams to become a pro and i will make it.
+            <br>
+            what can i do to achieve?
+            
+         </p>
+         <ul>
+                <li>discipline</li>
+                <li>will</li>
+                <li>a computer</li>
+               <li>hands</li>
+         </ul>
+         <p>Check out my favorite site:</p>
+        </div>
+        <div class="links">
+         <a href="https://www.google.com">Visit Google</a>
+         <br><br>
+         <img src="https://picsum.photos/300/200" alt="random image" width="300">
+         <br><br>
+         <a href="contact.html">Contact Me</a>
+         <br><br>
+         <button id="myButton">Click Me!</button>
+         <p id="message"></p>
+        </div>
+        <script>
+            let button = document.getElementById("myButton");
+            let message = document.getElementById("message");
+            let isVisible = false;
+            button.onclick = function(){
+                if (isVisible === false){
+                    message.textContent = "Hello! Welcome to my page";
+                    button.textContent = "Hide Message";
+                    let isVisible = true
+                } else {
+                    message.textContent = "";
+                    button.textContent = "Click Me!";
+                    isVisible = false;
+                }
+            }
+        </script>     
+    </body>
+</html>

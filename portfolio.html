@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>NING Portfolio</title>
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+            body{
+                background-color: #0a0a0a;
+                color: white;
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            }
+            .navbar{
+                background-color: #111;
+                padding: 15px 40px;
+                display: flex;
+                justify-content:space-between;
+                align-items: center;
+                border-bottom: 2px solid greenyellow;
+            }
+            .navbar h3 {
+                color: greenyellow;
+                font-size: 20px;
+
+            }
+            .navbar a{
+                color: white;
+                text-decoration: none;
+                margin-left: 20px;
+                font-size: 14px;
+            }
+            .navbar a:hover{
+                color: greenyellow;
+
+            }
+            .container{
+                max-width: 750px;
+                margin: 0 auto;
+                padding: 40px 20px;
+            }
+            .hero {
+                background-color: #111;
+                border-radius: 15px;
+                padding: 40px;
+                text-align: center;
+                margin-bottom: 30px;
+                border: 1px solid #222;
+            }
+            .hero img{
+                width: 130px;
+                height: 130px;
+                border-radius: 50%;
+                object-fit: cover;
+                border: 3px solid greenyellow;
+                margin-bottom: 20px;
+            }
+            .hero h1{
+                font-size: 28px;
+                color: white;
+            }
+            .hero h1 span{
+                color: greenyellow;
+            }
+            .hero p{
+                color: #aaa;
+                margin-top: 10px;
+                font-size: 16px;
+                line-height: 1.6;
+            }
+            .card{
+                background-color: #111;
+                border-radius: 15px;
+                padding: 30px;
+                margin-bottom: 30px;
+                border: 1px solid #222;
+            }
+            .card h2{
+                color: greenyellow;
+                margin-bottom: 15px;
+                font-size: 20px;
+            }
+            .card p{
+                color: #ccc;
+                font-size: 15px;
+                line-height: 1.6;
+                margin-bottom: 10px;
+            }
+            .skills-group{
+                margin-bottom: 15px;
+            }
+            .skills-group h3{
+                color: aqua;
+                margin-bottom: 8px;
+            }
+            .skills-group ul{
+                list-style: none;
+                padding: 0;
+            }
+            .skills-group ul li{
+                background-color: #1a1a1a;
+                padding: 8px 15px;
+                margin-bottom: 5px;
+                border-radius: 5px;
+                border-radius: 5px;
+                color: #ccc;
+                border-left: 3px solid greenyellow;
+            }
+            .skills-group ul li:hover{
+                background-color: #222;
+                color: white;
+            }
+            .project-link {
+                display: block;
+                background-color: #1a1a1a;
+                color: aqua;
+                text-decoration: none;
+                padding: 12px 15px;
+                border-radius: 8px;
+                margin-bottom: 10px;
+                border-left: 3px solid aqua;
+                font-weight: bold;
+            }
+            .project-link:hover{
+                background-color: #222;
+                color: greenyellow;
+                border-left-color: greenyellow;
+            }
+            .contact-link{
+                display: block;
+                color: aqua;
+                text-decoration: none;
+                padding: 8px 0;
+                font-weight: bold;
+
+            }
+            .contact-link:hover{
+                color: greenyellow;
+            }
+            .footer{
+                text-align: center;
+                padding: 20px;
+                color: #444;
+                font-size: 13px;
+                border-top: 1px solid #222;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="navbar">
+            <h3>Ning.</h3>
+            <div>
+               <a href="#hero">Home</a>
+               <a href="#skills">Skills</a>
+               <a href="#projects">Projects</a>
+               <a href="#contact">Contact</a>
+            </div>
+        </div>
+       
+        <div class="container">
+            <div class="hero" id="hero">
+                <img src="photo.jpg" alt="Ning">
+                <h1>Hi, I'm <span>Ning</span></h1>
+            <p>Aspiring web developer - overcoming his fears and becoming one of the bests in this field.</p>
+        </div>
+        <div class="card" id="skills">
+            <h2>Skills acquired</h2>
+            <p>In a span of 3 days, I've learnt the following:</p>
+                <br><br>
+                <div class="skills-group">
+                <h3>HTML</h3>
+            
+            <ul>
+                <li>Basics of website creation</li>
+                <li>Page linking and insertion of images</li>
+                <li>Register and login forms</li>
+            </ul>
+            </div>
+            <div class="skills-group">
+            <h3>CSS</h3>
+            <ul>
+                <li>Adding colors to background</li>
+                <li>Font styling</li>
+                <li>Borders and spacing</li>
+                <li>Hovering and effects</li>
+            </ul>
+            </div>
+            <div class="skills-group">
+            <h3>JavaScript</h3>
+            <ul>
+                <li>Button creation and responsiveness</li>
+                <li>Conditions and validations</li>
+            </ul>
+            </div>
+        </div>
+        <div class="card" id="projects">
+            <h2>Projects</h2>
+            <p>To see the various projects I've worked on, get to:</p>
+            <a class="project-link" href="index.html">About Me Page</a>
+            
+            <a class="project-link" href="register.html">Registration Form</a>
+            
+            <a class="project-link" href="login.html">About Me Page</a>
+        </div>
+        <div class="card" id="contact">
+             <h2>Contact</h2>
+            <p>Want to reach out? here's how:</p>
+            <a class="project-link" href="mailto:haroldning@gmail.com">Email Address</a>
+            
+            <a class="project-link" href="contact.html">Contact Website</a>
+        </div>
+        </div>
+        <div class="footer">
+            <p>Built by Ning - 2026</p>
+        </div>
+    </body>
+</html>
